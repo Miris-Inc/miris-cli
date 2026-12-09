@@ -16,3 +16,7 @@ Installation steps for every platform are in the [Miris documentation](https://d
 - **Anything else:** email [support@miris.com](mailto:support@miris.com).
 
 We don't accept pull requests.
+
+## License
+
+Use of the Miris CLI is subject to the [Miris Terms of Use](https://www.miris.com/terms-of-use).
